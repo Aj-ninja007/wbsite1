@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: dilconnect-api
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: SUPABASE_URL
+        value: YOUR_SUPABASE_URL
+      - key: SUPABASE_SERVICE_KEY
+        value: YOUR_SUPABASE_SERVICE_KEY
+      - key: JWT_SECRET
+        value: YOUR_JWT_SECRET
+      - key: ADMIN_PASSWORD
+        value: YOUR_ADMIN_PASSWORD
+      - key: UPI_ID
+        value: yourname@upi
+      - key: UPI_NAME
+        value: DilConnect
+      - key: WHATSAPP_NUMBER
+        value: "919999999999"
+      - key: FRONTEND_URL
+        value: https://your-app.netlify.app
